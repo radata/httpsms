@@ -20,7 +20,7 @@ export default defineNuxtConfig({
     download: true,
   },
 
-  css: ['vuetify/styles'],
+  css: ['vuetify/styles', 'v-phone-input/styles'],
 
   site: {
     url: process.env.APP_URL || 'https://httpsms.com',
@@ -113,7 +113,7 @@ export default defineNuxtConfig({
   runtimeConfig: {
     public: {
       apiBaseUrl: process.env.API_BASE_URL || 'http://localhost:8000',
-      clientVersion: process.env.GITHUB_SHA || 'dev',
+      clientVersion: process.env.GITHUB_RUN_ID || 'dev',
       appUrl: process.env.APP_URL || 'https://httpsms.com',
       appName: process.env.APP_NAME || 'HTTP SMS',
       appGithubUrl:
@@ -145,7 +145,6 @@ export default defineNuxtConfig({
       firebaseApiKey: process.env.FIREBASE_API_KEY || '',
       firebaseAuthDomain: process.env.FIREBASE_AUTH_DOMAIN || '',
       firebaseProjectId: process.env.FIREBASE_PROJECT_ID || '',
-      firebaseStorageBucket: process.env.FIREBASE_STORAGE_BUCKET || '',
       firebaseMessagingSenderId: process.env.FIREBASE_MESSAGING_SENDER_ID || '',
       firebaseAppId: process.env.FIREBASE_APP_ID || '',
       firebaseMeasurementId: process.env.FIREBASE_MEASUREMENT_ID || '',
